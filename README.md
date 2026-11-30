@@ -51,7 +51,7 @@ The ATM Interface is a console-based banking application developed using Java an
 - Implementing basic banking operations.
 
 ## Author
-Your Name
+Ashok Gowda S P
 
 ## Internship
 Oasis Infobyte – OIBSIP Java Development Internship
